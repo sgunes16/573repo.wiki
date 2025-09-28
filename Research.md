@@ -32,3 +32,238 @@ This command pull the all of the data from remote with repository and merges wit
 
 `git push`
 This command push HEAD to the remote repository.
+
+
+# Wikidata
+
+## What is Wikidata?
+
+Wikidata is project for knowledge database which is operated by Wikimedia same with Wikimedia. People or machines can queries data from here. There are multiple API options such as sparql or graphql. I examined GraphQL API for this wiki.
+
+## Querys
+
+You can use this [this website](https://tptools.toolforge.org/wdql.html) 
+
+### Query with item id
+
+You can directly query with item id
+
+> Input
+``` 
+{
+  item(id: "Q5") {
+    id
+    labels(languages: ["en"]) {
+      value
+      language
+    }
+    descriptions(languages: ["en"]) {
+      value
+      language
+    }
+  }
+}
+``` 
+
+> Output
+
+``` 
+{
+  "data": {
+    "item": {
+      "id": "Q5",
+      "labels": [
+        {
+          "value": "human",
+          "language": "en"
+        }
+      ],
+      "descriptions": [
+        {
+          "value": "any single member of Homo sapiens, unique extant species of the genus Homo",
+          "language": "en"
+        }
+      ]
+    }
+  }
+}
+``` 
+
+### Query with different languages
+
+You can add different languages to your query
+
+> Input
+``` 
+{
+  item(id: "Q5") {
+    id
+    labels(languages: ["en","tr"]) {
+      value
+      language
+    }
+    descriptions(languages: ["en","tr"]) {
+      value
+      language
+    }
+  }
+}
+``` 
+
+> Output
+
+``` 
+{
+  "data": {
+    "item": {
+      "id": "Q5",
+      "labels": [
+        {
+          "value": "human",
+          "language": "en"
+        },
+        {
+          "value": "insan",
+          "language": "tr"
+        }
+      ],
+      "descriptions": [
+        {
+          "value": "any single member of Homo sapiens, unique extant species of the genus Homo",
+          "language": "en"
+        },
+        {
+          "value": "Homo cinsinin mevcut tek türü olan Homo sapiens'in her bir üyesi",
+          "language": "tr"
+        }
+      ]
+    }
+  }
+}
+``` 
+### Querying with Aliases
+
+You can query also aliases of item
+
+> Input
+
+``` 
+{
+  item(id:"Q5"){
+    id
+    labels(languages: ["en"]) {
+      value
+      language
+    }
+    descriptions(languages: ["en"]) {
+      value
+      language
+    }
+    aliases(languages: ["en"]) {
+      value
+      language
+    }
+  }
+}
+``` 
+> Output
+
+``` 
+{
+  "data": {
+    "item": {
+      "id": "Q5",
+      "labels": [
+        {
+          "value": "human",
+          "language": "en"
+        }
+      ],
+      "descriptions": [
+        {
+          "value": "any single member of Homo sapiens, unique extant species of the genus Homo",
+          "language": "en"
+        }
+      ],
+      "aliases": [
+        {
+          "value": "human being",
+          "language": "en"
+        },
+        {
+          "value": "people",
+          "language": "en"
+        },
+        {
+          "value": "individual human",
+          "language": "en"
+        },
+        {
+          "value": "nonfictional human",
+          "language": "en"
+        },
+        {
+          "value": "non-fictional human",
+          "language": "en"
+        },
+        {
+          "value": "person",
+          "language": "en"
+        },
+        {
+          "value": "individual Homo sapiens",
+          "language": "en"
+        },
+        {
+          "value": "modern human",
+          "language": "en"
+        }
+      ]
+    }
+  }
+}
+
+``` 
+
+### Querying property
+
+For querying property you can search with property id.
+
+> Input
+``` 
+{
+  property(id:"p367"){
+    id
+    labels(languages: ["en"]) {
+      value
+      language
+    }
+    descriptions(languages: ["en"]) {
+      value
+      language
+    }
+  }
+}
+``` 
+> Output
+```
+{
+  "data": {
+    "property": {
+      "id": "P367",
+      "labels": [
+        {
+          "value": "astronomic symbol image",
+          "language": "en"
+        }
+      ],
+      "descriptions": [
+        {
+          "value": "image of the symbol that identify a planet or an asteroid of the solar system",
+          "language": "en"
+        }
+      ]
+    }
+  }
+}
+```
