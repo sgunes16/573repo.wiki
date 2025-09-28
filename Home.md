@@ -17,4 +17,4 @@ _**Labels**_
 _**Main Contributors**_
 
 * Mustafa Selman Güneş - @sgunes16
-* Suzan Üsküdarli @uskudarli
+* Suzan Üsküdarli - @uskudarli
