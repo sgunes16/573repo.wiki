@@ -10,6 +10,11 @@ _**Labels**_
 
 **Research** - Research for related issue 
 
+***
+
+_**Pages**_
+
+**[Research](https://github.com/sgunes16/573repo/wiki/Research)** - Git and Wiki Data research
 
 ***
 
