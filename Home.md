@@ -1,1 +1,1 @@
-This wiki will cover all of the need for this repo.
+This wiki will cover all of the information need for this repo.
