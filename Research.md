@@ -1,7 +1,7 @@
 # Git
 
 ## What is Git?
-Git is a one of the way for version control system. It manages all of the changes at repositories and index them. You can think that like a change log. When every commit, it creates new index numbers and it lives at repository for ever if you don't rebase it. Also it helps to contributing for multi-person projects.
+Git is one of the most widely used version control systems. It manages all of the changes at repositories and index them. You can think that like a change log. When every commit, it creates new index numbers and it lives at repository for ever if you don't rebase it. Also it helps to contributing for multi-person projects.
 
 ## Git Commands
 Some of the most commonly used git commands are:
