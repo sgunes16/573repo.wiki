@@ -1,4 +1,4 @@
-# Term Project Milestone Report
+
 
 ## Requirements
 Prior to implementing the demo presented to the customer, a comprehensive requirements analysis was conducted based on the customer's requests, resulting in a well-defined set of requirements. Subsequently, selected requirements, particularly those deemed essential for the demo, were successfully implemented. The demo showcased numerous sophisticated features including a map-based dashboard interface, comprehensive listing of offers and wants, intuitive forms for creating new offers and wants, and an interactive map experience. Furthermore, mock data was strategically utilized on various website pages to provide the customer with clear insights into the design direction while ensuring strict adherence to the established requirements.
