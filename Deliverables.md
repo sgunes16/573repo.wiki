@@ -1,3 +1,6 @@
+## Final Report
+* [Final Report](https://github.com/sgunes16/573repo/blob/main/deliverables/Swe573%20Fall%202025%20-%20Final%20Project%20Report%20-%20Mustafa%20Selman%20Gu%CC%88nes%CC%A7.pdf)
+
 ## SRS Document
 * [SRS Document](https://github.com/sgunes16/573repo/blob/main/deliverables/SRS_DOCUMENT.md)
 
