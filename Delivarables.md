@@ -23,7 +23,7 @@
 * [Test Plan & Results](https://github.com/sgunes16/573repo/blob/main/deliverables/TEST_PLAN_AND_RESULTS.md)
 * [Test Tracebility Matrix](https://github.com/sgunes16/573repo/blob/main/deliverables/TEST_TRACEBILITY_MATRIX.md)
 
-# Use of AI
+## Use of AI
 * [Use of AI](https://github.com/sgunes16/573repo/blob/main/deliverables/USE_OF_AI.md)
 
 ## Lessons Learned
